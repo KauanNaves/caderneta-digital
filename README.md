@@ -10,10 +10,10 @@
     - Alterar cadastro de clientes
     - Deletar clientes
 
-#### Vendas
-    - Cadastrar vendas por cliente
-    - Visualizar vendas realizadas (organizadas por clientes e por data)
-    - Alterar vendas
+#### Compras
+    - Cadastrar compras por cliente
+    - Visualizar compras realizadas (organizadas por clientes e por data)
+    - Alterar compras   
 
 #### Pagamentos
     - Adicionar pagamento por cliente
