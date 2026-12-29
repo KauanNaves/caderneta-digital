@@ -8,3 +8,11 @@ class FalhaNoBancoDeDados(Exception):
 
 class FalhaNaExecucaoDoPrograma(Exception):
     pass
+
+
+class NenhumCadastroEncontrado(Exception):
+    pass
+
+
+class ClienteNaoEncontrado(Exception):
+    pass

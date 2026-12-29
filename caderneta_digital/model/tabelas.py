@@ -1,7 +1,7 @@
 import sqlite3
 
 # Nome do banco
-NOME_BANCO = 'caderneta_digital.db'
+NOME_BANCO = '../caderneta_digital.db'
 
 
 def tabela_clientes():
